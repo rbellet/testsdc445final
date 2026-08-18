@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/rbellet/testsdc445final.git/static/css/main.0c3da492.css",
-    "main.js": "/rbellet/testsdc445final.git/static/js/main.d54cdb89.js",
-    "index.html": "/rbellet/testsdc445final.git/index.html",
-    "main.0c3da492.css.map": "/rbellet/testsdc445final.git/static/css/main.0c3da492.css.map",
-    "main.d54cdb89.js.map": "/rbellet/testsdc445final.git/static/js/main.d54cdb89.js.map"
+    "main.css": "/testsdc445final/static/css/main.0c3da492.css",
+    "main.js": "/testsdc445final/static/js/main.d54cdb89.js",
+    "index.html": "/testsdc445final/index.html",
+    "main.0c3da492.css.map": "/testsdc445final/static/css/main.0c3da492.css.map",
+    "main.d54cdb89.js.map": "/testsdc445final/static/js/main.d54cdb89.js.map"
   },
   "entrypoints": [
     "static/css/main.0c3da492.css",
